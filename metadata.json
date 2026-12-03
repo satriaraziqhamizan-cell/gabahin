@@ -1,0 +1,11 @@
+{
+  "name": "GABAHIN",
+  "description": "Aplikasi pendamping pengering gabah hibrida (surya dan sekam padi) untuk kelompok tani dan koperasi desa.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
